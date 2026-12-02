@@ -1,3 +1,15 @@
+## 4.1.4 (2026-11-28)
+
+### Dependency updates
+
+- update dependency gradle to v9.9.3 (#43) ([911f4](https://github.com/tomasbjerre/git-changelog-command-line/commit/911f41738e8c015) renovate[bot])  
+- update dependency gradle to v9.9.2 (#41) ([99e84](https://github.com/tomasbjerre/git-changelog-command-line/commit/99e844934472dfd) renovate[bot])  
+- update dependency se.bjurr.gitchangelog:git-changelog-lib to v5.0.2 (#42) ([bd18a](https://github.com/tomasbjerre/git-changelog-command-line/commit/bd18ae28f0dcc32) renovate[bot])  
+- update dependency tools.jackson.core:jackson-databind to v3.3.0 (#40) ([d25c6](https://github.com/tomasbjerre/git-changelog-command-line/commit/d25c65d3eb8fa86) renovate[bot])  
+- update dependency gradle to v9.9.1 (#39) ([c9880](https://github.com/tomasbjerre/git-changelog-command-line/commit/c9880fe2c62c0b1) renovate[bot])  
+- update dependency gradle to v9.9.0 (#38) ([9d9e3](https://github.com/tomasbjerre/git-changelog-command-line/commit/9d9e3e71254e118) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-command-shadow to v2.4.5 (#37) ([ee617](https://github.com/tomasbjerre/git-changelog-command-line/commit/ee6171ae85d0463) renovate[bot])  
+- update dependency se.bjurr.gitchangelog:git-changelog-lib to v5.0.1 (#36) ([3d8b2](https://github.com/tomasbjerre/git-changelog-command-line/commit/3d8b2095fa2c502) renovate[bot])  
 ## 4.1.3 (2026-10-24)
 
 ### Dependency updates
